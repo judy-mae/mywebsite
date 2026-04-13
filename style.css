@@ -1,0 +1,268 @@
+/* General Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5fff5; /* light green background */
+  color: #2e2e2e;
+}
+
+/* Header */
+header {
+  background: #2e7d32; /* deep green */
+  color: #fff;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+.top-icons a {
+  margin-left: 10px;
+  text-decoration: none;
+  color: #fff;
+  font-size: 20px;
+}
+
+/* Navigation */
+nav {
+  background: #388e3c; /* medium green */
+  padding: 10px;
+  text-align: center;
+}
+nav a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-size: 16px;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Search Bar */
+.search-bar {
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+  background: #e8f5e9; /* pale green */
+}
+.search-bar input {
+  width: 250px;
+  padding: 8px;
+  border: 1px solid #a5d6a7;
+  border-radius: 4px;
+}
+.search-bar button {
+  margin-left: 10px;
+  padding: 8px 12px;
+  background: #2e7d32;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.search-bar button:hover {
+  background: #1b5e20;
+}
+
+/* Product Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Product Card */
+.product-card {
+  border: 1px solid #c8e6c9;
+  border-radius: 6px;
+  padding: 10px;
+  text-align: center;
+  background: #ffffff;
+  box-shadow: 0 2px 5px rgba(46, 125, 50, 0.2);
+}
+.product-card img {
+  width: 180px;       /* fixed width para lahat pantay */
+  height: 180px;      /* fixed height para uniform */
+  object-fit: cover;  /* crop para hindi ma-distort */
+  border-radius: 4px;
+  display: block;
+  margin: 0 auto 10px; /* center at may space sa baba */
+}
+
+
+/* Product detail page image */
+.product-detail img {
+  width: 300px;       /* mas maliit na size */
+  height: auto;       /* para hindi ma-distort */
+  object-fit: cover;  /* crop kung sobrang laki */
+  display: block;
+  margin: 0 auto 20px; /* naka-center at may space sa baba */
+  border-radius: 8px;
+}
+
+
+
+
+
+
+
+
+
+
+
+.product-card h3 {
+  margin: 10px 0 5px;
+  font-size: 16px;
+  color: #2e7d32;
+}
+.product-card p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 8px;
+}
+.product-card span {
+  font-weight: bold;
+  color: #1b5e20;
+  display: block;
+  margin-bottom: 8px;
+}
+.product-card button {
+  background: #388e3c;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.product-card button:hover {
+  background: #2e7d32;
+}
+
+.social-icons {
+  display: flex;
+  align-items: center;
+}
+
+.social-icons a img {
+  width: 28px;
+  height: 28px;
+  margin-right: 10px;
+  transition: transform 0.3s;
+}
+
+.social-icons a img:hover {
+  transform: scale(1.2);
+}
+
+
+
+
+
+
+.footer {
+  background-color: #2e7d32; /* eco-green */
+  color: #fff;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.footer-column {
+  flex: 1 1 200px;
+  margin: 10px;
+}
+
+.footer-column h4 {
+  margin-bottom: 15px;
+  font-size: 16px;
+  border-bottom: 2px solid #a5d6a7;
+  padding-bottom: 5px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin: 8px 0;
+}
+
+.footer-column ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-column ul li a:hover {
+  text-decoration: underline;
+}
+
+.footer-column form {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-column input {
+  padding: 8px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 4px;
+}
+
+.footer-column button {
+  background-color: #a5d6a7;
+  border: none;
+  padding: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.footer-column button:hover {
+  background-color: #81c784;
+}
+
+.social-icons {
+  display: flex;
+  align-items: center;
+}
+
+.social-icons a img {
+  width: 28px;
+  height: 28px;
+  margin-right: 10px;
+  transition: transform 0.3s;
+}
+
+.social-icons a img:hover {
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #a5d6a7;
+  padding-top: 10px;
+}
+
+.footer-bottom .eco-deals a {
+  background-color: #ff9800;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.footer-bottom .eco-deals a:hover {
+  background-color: #f57c00;
+}
+

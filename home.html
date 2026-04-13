@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Home - PandanCraft</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+
+<script type="module">
+  import { auth } from "./firebase-config.js";
+  import { onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js";
+
+  onAuthStateChanged(auth, (user) => {
+    const userIcon = document.getElementById("userIcon");
+    if (user) {
+      // May naka-login, ipakita ang user icon
+      userIcon.style.display = "inline-block";
+    } else {
+      // Walang naka-login, itago ang user icon
+      userIcon.style.display = "none";
+    }
+  });
+</script>
+
+
+
+
+<body>
+  <!-- Header -->
+ <header>
+  <h1>PandanCraft</h1>
+  <div class="top-icons">
+    <input type="text" id="searchBox" placeholder="Search products...">
+    <button onclick="searchProduct()">🔍</button>
+    <a href="cart.html">🛒</a>
+    <!-- 👤 User icon na papunta sa profile -->
+    <a href="profile.html" id="userIcon">👤</a>
+  </div>
+</header>
+
+
+
+
+
+
+
+
+
+
+  <!-- Navigation -->
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="cart.html">Cart</a>
+    <a href="checkout.html">Checkout</a>
+
+    <a href="index.html">Logout</a>
+  </nav>
+
+  <!-- Product Grid -->
+  <div id="product-grid" class="grid">
+    <div class="product-card">
+      <a href="a.html">
+        <img src="assets/images/product/a.jpg" alt="Tampi Hat">
+      </a>
+      <h3>Tampi Hat</h3>
+      <p>Wide-brim handcrafted straw hat designed for maximum sun protection..</p>
+      <span>₱500</span>
+    </div>
+
+<div class="product-card">
+  <a href="b.html">
+    <img src="assets/images/product/b.jpg" alt="Tampi Round">
+  </a>
+  <h3>Tampi Round</h3>
+  <p>Colorful woven tote bag, durable and perfect for everyday errands..</p>
+  <span>₱350</span>
+
+</div>
+
+    <div class="product-card">
+      <a href="c.html">
+        <img src="assets/images/product/c.jpg" alt="Woven Big Basket">
+      </a>
+      <h3>Woven Big Basket</h3>
+      <p>Traditional handwoven mat made from sustainable materials.</p>
+      <span>₱400</span>
+    </div>
+
+    <div class="product-card">
+      <a href="d.html">
+        <img src="assets/images/product/d.jpg" alt="Handwoven Basket">
+      </a>
+      <h3>Handwoven Basket</h3>
+      <p>Set of eco-friendly woven bags, ideal for shopping and daily use.</p>
+      <span>₱300</span>
+    </div>
+
+    <div class="product-card">
+      <a href="e.html">
+        <img src="assets/images/product/e.jpg" alt="Cushion">
+      </a>
+      <h3>Cushion</h3>
+      <p>Lightweight handmade fan crafted for cooling comfort in hot weather.</p>
+      <span>₱150</span>
+    </div>
+
+    <div class="product-card">
+      <a href="f.html">
+        <img src="assets/images/product/f.jpg" alt="Classy Bag">
+      </a>
+      <h3>Classy Bag</h3>
+      <p>Elegant handcrafted wallets made from sustainable nipa materials.</p>
+      <span>₱250</span>
+    </div>
+        
+  <div class="product-card">
+      <a href="g.html">
+        <img src="assets/images/product/g.jpg" alt="“Small Handwoven Pandan Basket">
+      </a>
+      <h3>Small Handwoven Pandan Basket</h3>
+      <p>Vibrant handcrafted fans made from eco-friendly woven materials..</p>
+      <span>₱150</span>
+    </div>
+  
+    <div class="product-card">
+      <a href="h.html">
+        <img src="assets/images/product/h.jpg" alt="Pandan Handbag">
+      </a>
+      <h3>Pandan Handbag</h3>
+      <p>Durable woven tote bag perfect for everyday use and shopping.</p>
+      <span>₱350</span>
+    </div>
+
+    <div class="product-card">
+      <a href="i.html">
+        <img src="assets/images/product/i.jpg" alt="Decorative woven basket">
+      </a>
+      <h3>Decorative woven basket</h3>
+      <p>Colorful handcrafted bag inspired by festive Filipino patterns.</p>
+      <span>₱250</span>
+    </div>
+
+    <div class="product-card">
+      <a href="j.html">
+        <img src="assets/images/product/j.jpg" alt="Small Pandan Box">
+      </a>
+      <h3>Small Pandan Box</h3>
+      <p>Elegant woven tote with bold dark handles and geometric designs.</p>
+      <span>₱270</span>
+    </div>
+    
+    <div class="product-card">
+      <a href="k.html">
+        <img src="assets/images/product/k.jpg" alt="Pandan Handbag">
+      </a>
+      <h3>Pandan Handbag</h3>
+      <p>Lightweight pastel-colored tote ideal for casual outings.</p>
+      <span>₱220</span>
+    </div>
+
+    <div class="product-card">
+      <a href="l.html">
+        <img src="assets/images/product/l.jpg" alt="Small pandan box with handle">
+      </a>
+      <h3>Small pandan box with handle</h3>
+      <p>Stylish green woven bag with a modern checkered pattern.</p>
+      <span>₱250</span>
+    </div>
+    
+     <div class="product-card">
+      <a href="m.html">
+        <img src="assets/images/product/m.jpg" alt="Tampi Small Hat">
+      </a>
+      <h3>Tampi Small Hat</h3>
+      <p>Spacious eco-friendly tote with a sleek green woven finish.</p>
+      <span>₱300</span>
+    </div>
+
+     <div class="product-card">
+      <a href="n.html">
+        <img src="assets/images/product/n.jpg" alt="Sambalilo Hat">
+      </a>
+      <h3>Sambalilo Hat</h3>
+      <p>Compact woven storage box for organizing small items.</p>
+      <span>₱99</span>
+    </div>
+
+     <div class="product-card">
+      <a href="o.html">
+        <img src="assets/images/product/o.jpg" alt="Woven Gift Box">
+      </a>
+      <h3>Woven Gift Box</h3>
+      <p>Handcrafted box with lid, perfect for home organization..</p>
+      <span>₱150</span>
+    </div>
+
+     <div class="product-card">
+      <a href="p.html">
+        <img src="assets/images/product/p.jpg" alt="Big Pandan Bag">
+      </a>
+      <h3>Big Pandan Bag</h3>
+      <p>Wide-brimmed straw hat for sun protection and style.</p>
+      <span>₱220</span>
+    </div>
+
+    
+     <div class="product-card">
+      <a href="q.html">
+        <img src="assets/images/product/q.jpg" alt="Pandan Mat">
+      </a>
+      <h3>Pandan Mat</h3>
+      <p>Colorful straw hat designed for a vibrant summer look.</p>
+      <span>₱250</span>
+    </div>
+
+    
+     <div class="product-card">
+      <a href="r.html">
+        <img src="assets/images/product/r.jpg" alt="Woven Tray">
+      </a>
+      <h3>Woven Tray</h3>
+      <p>Simple and elegant straw hat for everyday outdoor wear</p>
+      <span>₱200</span>
+    </div>
+
+    
+     <div class="product-card">
+      <a href="s.html">
+        <img src="assets/images/product/s.jpg" alt="Pandan mini box">
+      </a>
+      <h3>Pandan mini box</h3>
+      <p>Lightweight and breathable pandan hat, perfect for sunny days.</p>
+      <span>₱199</span>
+    </div>
+
+    
+     <div class="product-card">
+      <a href="t.html">
+        <img src="assets/images/product/t.jpg" alt="Pandan Wallet">
+      </a>
+      <h3>Pandan Wallet</h3>
+      <p>Durable handwoven pandan hat with a simple, stylish look.</p>
+      <span>₱219</span>
+    </div>
+
+    
+     <div class="product-card">
+      <a href="u.html">
+        <img src="assets/images/product/u.jpg" alt="flap woven bag">
+      </a>
+      <h3>flap woven bag</h3>
+      <p>Elegant wide-brim hat that offers extra sun protection.</p>
+       <span>₱156</span>
+    </div>
+
+    
+     <div class="product-card">
+      <a href="v.html">
+        <img src="assets/images/product/v.jpg" alt="Tampipi Box">
+      </a>
+      <h3>Tampipi Box</h3>
+      <p>Compact handwoven fan, easy to carry anywhere.</p>
+      <span>₱159</span>
+    </div>
+
+    
+    
+     <div class="product-card">
+      <a href="w.html">
+        <img src="assets/images/product/w.jpg" alt="Woven Gift Boxes">
+      </a>
+      <h3>.Woven Gift Boxes</h3>
+      <p>Traditional pandan fan that is durable and refreshing to use.</p>
+      <span>₱139</span>
+    </div>
+    
+     <div class="product-card">
+      <a href="x.html">
+        <img src="assets/images/product/x.jpg" alt="Classy Bag">
+      </a>
+      <h3>Classy Bag</h3>
+      <p>Colorful handwoven fan that adds a fun and vibrant touch.</p>
+      <span>₱149</span>
+    </div>
+
+    
+     <div class="product-card">
+      <a href="y.html">
+        <img src="assets/images/product/y.jpg" alt="Woven Tote Bag">
+      </a>
+      <h3>Woven Tote Bag</h3>
+      <p>Eco-friendly tissue holder with a clean, natural look.</p>
+      <span>₱269</span>
+    </div>
+
+      <div class="product-card">
+      <a href="z.html">
+        <img src="assets/images/product/z.jpg" alt="Cushion">
+      </a>
+      <h3>Cushion</h3>
+      <p>Handwoven pandan mat with vibrant colors, perfect for sleeping or lounging.</p>
+      <span>₱259</span>
+    </div>
+
+      <div class="product-card">
+      <a href="1.html">
+        <img src="assets/images/product/1.jpg" alt="Pandan Envelope">
+      </a>
+      <h3>Pandan Envelope</h3>
+      <p>Eco-friendly pandan carpet, handwoven for durability and style.</p>
+      <span>₱199</span>
+    </div>
+
+     <div class="product-card">
+      <a href="2.html">
+        <img src="assets/images/product/2.jpg" alt="Classy Bag">
+      </a>
+      <h3>Classy Bag</h3>
+      <p>Traditional handwoven banig carpet made from sustainable pandan fibers.</p>
+      <span>₱199</span>
+    </div>
+
+     <div class="product-card">
+      <a href="3.html">
+        <img src="assets/images/product/3.jpg" alt="handwoven food wrapper">
+      </a>
+      <h3>handwoven food wrapper</h3>
+      <p>A lightweight woven bamboo hat that provides cool comfort and protection from the sun.</p>
+      <span>₱199</span>
+    </div>
+
+     <div class="product-card">
+      <a href="4.html">
+        <img src="assets/images/product/4.jpg" alt="Pandan Mat">
+      </a>
+      <h3>Pandan Mat</h3>
+      <p>A durable handcrafted cone hat made from natural bamboo, designed for everyday sun protection</p>
+      <span>₱199</span>
+    </div>
+    
+
+
+     
+
+
+
+  <script>
+    function searchProduct() {
+      const query = document.getElementById("searchBox").value.toLowerCase();
+      const cards = document.querySelectorAll(".product-card");
+      cards.forEach(card => {
+        const name = card.querySelector("h3").textContent.toLowerCase();
+        if (name.includes(query)) {
+          card.style.display = "block";
+        } else {
+          card.style.display = "none";
+        }
+      });
+    }
+  </script>
+
+<!-- PandanCraft Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h4>Customer Service</h4>
+      <ul>
+        <li><a href="#">Help Centre</a></li>
+        <li><a href="#">Order Tracking</a></li>
+        <li><a href="#">Return & Refund</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>About Pandan Craft</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Our Story</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Payment</h4>
+      <ul>
+        <li>GCash</li>
+        <li>Maya</li>
+        <li>Bank Transfer</li>
+        <li>Visa / Mastercard</li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Logistics</h4>
+      <ul>
+        <li>LBC</li>
+        <li>J&T Express</li>
+        <li>Ninja Van</li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Follow Us</h4>
+      <div class="social-icons">
+        <a href="#"><img src="assets/images/product/facebook.svg" alt="Facebook"></a>
+        <a href="#"><img src="assets/images/product/instagram.svg" alt="Instagram"></a>
+        <a href="#"><img src="assets/images/product/tiktok.svg" alt="TikTok"></a>
+        <a href="#"><img src="assets/images/product/youtube.svg" alt="YouTube"></a>
+      </div>
+    </div>
+
+    <div class="footer-column">
+      <h4>Stay Connected</h4>
+      <form>
+        <input type="email" placeholder="Enter your email">
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Pandan Craft. All Rights Reserved.</p>
+    <p class="eco-deals"><a href="#">Daily Eco Deals</a></p>
+  </div>
+</footer>
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

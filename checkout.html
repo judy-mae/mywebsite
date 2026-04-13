@@ -1,0 +1,93 @@
+
+You sent
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout - My E-Commerce Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Checkout</h1>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart</a>
+      <a href="index.html">Logout</a>
+    </nav>
+  </header>
+
+  <main class="checkout">
+    <h2>Items in checkout</h2>
+    <p>Items in your cart will be displayed here.</p>
+
+    
+    <!-- Example layout -->
+    <div class="order-item">
+      <img src="assets/images/product/a.jpg" alt="Tampi Hat" width="80">
+      <span>Tampi Hat</span>
+      <span>₱300</span>
+    </div>
+
+    <div class="order-total">
+      <strong>Total: ₱300</strong>
+    </div>
+
+    <button>Place Order</button>
+  </main>
+
+<main class="checkout">
+  
+  
+<script>
+  // Basahin ang cart mula sa localStorage
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  let total = parseFloat(localStorage.getItem("total")) || 0;
+
+  const orderItemsDiv = document.getElementById("order-items");
+  const orderTotalDiv = document.getElementById("order-total");
+
+  function renderCheckout() {
+    orderItemsDiv.innerHTML = "";
+    if (cart.length === 0) {
+      orderItemsDiv.innerHTML = "<p>Your cart is empty.</p>";
+    } else {
+      cart.forEach((item, index) => {
+        const div = document.createElement("div");
+        div.classList.add("order-item");
+        div.innerHTML = `
+          <img src="${item.image}" alt="${item.name}" width="80">
+          <span>${item.name}</span>
+          <span>₱${item.price.toFixed(2)}</span>
+          <button onclick="removeItem(${index})">Remove</button>
+        `;
+        orderItemsDiv.appendChild(div);
+      });
+      orderTotalDiv.innerHTML = <strong>Total: ₱${total.toFixed(2)}</strong>;
+    }
+  }
+
+  function removeItem(index) {
+    // Bawas sa total at tanggalin item
+    total -= cart[index].price;
+    cart.splice(index, 1);
+    localStorage.setItem("cart", JSON.stringify(cart));
+    localStorage.setItem("total", total);
+    renderCheckout();
+  }
+
+  function placeOrder() {
+    alert("✅ Order placed successfully!");
+    // optional: clear cart after order
+    localStorage.removeItem("cart");
+    localStorage.removeItem("total");
+    cart = [];
+    total = 0;
+    renderCheckout();
+  }
+
+  // Initial render
+  renderCheckout();
+</script>
+
